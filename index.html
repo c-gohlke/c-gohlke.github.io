@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clement Gohlke: machine learning and mathematical optimization for energy</title>
+<meta name="description" content="Clement Gohlke is a research engineer working on reinforcement learning, data science and mathematical optimization for the energy industry, and the author of LitRL.">
+<meta name="author" content="Clement Gohlke">
+<link rel="canonical" href="https://c-gohlke.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Clement Gohlke">
+<meta property="og:description" content="Research engineer: reinforcement learning, data science and mathematical optimization for the energy industry. Author of LitRL.">
+<meta property="og:url" content="https://c-gohlke.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Clement Gohlke",
+  "alternateName": "Clément Gohlke",
+  "url": "https://c-gohlke.github.io/",
+  "jobTitle": "Research Engineer",
+  "description": "Research engineer working on reinforcement learning, data science and mathematical optimization for the energy industry.",
+  "knowsAbout": [
+    "Machine learning",
+    "Reinforcement learning",
+    "Data science",
+    "Mathematical optimization",
+    "Mixed-integer linear programming",
+    "Model predictive control",
+    "Unit commitment",
+    "Energy industry"
+  ],
+  "alumniOf": [
+    {"@type": "CollegeOrUniversity", "name": "Eurecom"},
+    {"@type": "CollegeOrUniversity", "name": "The Hong Kong University of Science and Technology"}
+  ],
+  "award": [
+    "1st place, UHackFin 2017, the HKUST FinTech hackathon",
+    "National laureate, Olympiades de mathématiques 2013"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/clement-gohlke/",
+    "https://github.com/c-gohlke",
+    "https://huggingface.co/c-gohlke"
+  ]
+}
+</script>
+<style>
+  :root {
+    color-scheme: light dark;
+    --text: #1c1c1a;
+    --muted: #63635e;
+    --background: #fbfaf7;
+    --rule: #e2e0d8;
+    --accent: #1f5fbf;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --text: #ecebe6;
+      --muted: #a3a29b;
+      --background: #171715;
+      --rule: #33332f;
+      --accent: #8ab4f8;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font: 17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 4.5rem 1.5rem 4rem;
+  }
+  h1 {
+    margin: 0;
+    font-size: 2.4rem;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+  .tagline {
+    margin: 0.6rem 0 0;
+    color: var(--muted);
+    font-size: 1.15rem;
+  }
+  h2 {
+    margin: 3rem 0 0.9rem;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+  p { margin: 0 0 1rem; }
+  a {
+    color: var(--accent);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+  }
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  li { margin: 0 0 1.1rem; }
+  .entry { font-weight: 600; }
+  .year {
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .detail {
+    display: block;
+    color: var(--muted);
+  }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.4rem;
+    margin-top: 1.4rem;
+  }
+  .links li { margin: 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Clement Gohlke</h1>
+    <p class="tagline">Machine learning and mathematical optimization for the energy industry</p>
+    <ul class="links">
+      <li><a href="https://www.linkedin.com/in/clement-gohlke/" rel="me">LinkedIn</a></li>
+      <li><a href="https://github.com/c-gohlke" rel="me">GitHub</a></li>
+      <li><a href="https://huggingface.co/c-gohlke" rel="me">Hugging Face</a></li>
+      <li><a href="https://github.com/c-gohlke-rl/LitRL">LitRL</a></li>
+    </ul>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>
+      I am a research engineer. I work where machine learning, reinforcement learning, data science and mathematical
+      optimization meet, on sequential decisions under uncertainty in energy systems.
+    </p>
+    <p>
+      My work takes these methods from research prototypes to real-time control: scheduling and trading the flexibility
+      of thousands of residential batteries and electric vehicles on the day-ahead, intraday and imbalance markets, and
+      providing grid services such as frequency containment reserve. The tools are reinforcement learning, model
+      predictive control, Monte Carlo tree search and mixed-integer linear programming.
+    </p>
+  </section>
+
+  <section>
+    <h2>Open source</h2>
+    <ul>
+      <li>
+        <a class="entry" href="https://github.com/c-gohlke-rl/LitRL">LitRL</a>
+        <span class="detail">
+          A reinforcement learning library on PyTorch Lightning, with Soft Actor-Critic and an AlphaGo-style tree search.
+          It includes the unit commitment problem of a power system as an environment, with a mixed-integer linear
+          program as the reference solution.
+          <a href="https://pypi.org/project/litrl/">PyPI</a> ·
+          <a href="https://huggingface.co/c-gohlke/LitRL">models</a> ·
+          <a href="https://c-gohlke-litrl-demo-frontend.hf.space/folder/ConnectFour">demo</a>
+        </span>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Awards</h2>
+    <ul>
+      <li>
+        <a class="entry" href="https://bm.hkust.edu.hk/feature-stories/2018/01/uhackfin-brings-inaugural-fintech-week-successful-conclusion">1st place, UHackFin</a>
+        <span class="year">· 2017</span>
+        <span class="detail">
+          The FinTech hackathon of the HKUST Business School, sponsored by Alibaba Cloud. Our team, Kibbutz, built a
+          platform that allocates and accounts for money donated to charities.
+        </span>
+      </li>
+      <li>
+        <a class="entry" href="https://www.animath.fr/palmares-national-des-olympiades-academiques-de-1ere-2013/">National laureate, Olympiades de mathématiques</a>
+        <span class="year">· 2013</span>
+        <span class="detail">One of the 30 national laureates of the French mathematics olympiad, among 17,300 candidates.</span>
+      </li>
+      <li>
+        <span class="entry">Kaggle silver medal</span>
+        <span class="year">· 2023</span>
+        <span class="detail">Top 2% in the competition "Identifying Age-Related Conditions".</span>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <ul>
+      <li>
+        <span class="entry">Master in Data Science</span>
+        <span class="year">· 2019 to 2021</span>
+        <span class="detail">Eurecom (Institut Mines-Télécom), Sophia Antipolis, France</span>
+      </li>
+      <li>
+        <span class="entry">Bachelor of Engineering in Computer Science</span>
+        <span class="year">· 2014 to 2018</span>
+        <span class="detail">The Hong Kong University of Science and Technology</span>
+      </li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
