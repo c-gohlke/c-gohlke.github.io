@@ -141,6 +141,10 @@
     list-style: disc;
   }
   .bullets li { margin: 0 0 0.3rem; }
+  .bullets .bullets {
+    margin: 0.3rem 0 0;
+    list-style: circle;
+  }
   .links {
     display: flex;
     flex-wrap: wrap;
@@ -190,6 +194,14 @@
             <li>Connect Four, learned by self-play with the tree search and playable in the demo.</li>
             <li>LunarLander, with Soft Actor-Critic.</li>
             <li>Breakout, with Soft Actor-Critic.</li>
+            <li>
+              Unit commitment (scheduling problem of a power system)
+              <ul class="bullets">
+                <li>MILP</li>
+                <li>with learned priors to address scalability issues related to binaries</li>
+                <li>with learned value functions to address the scalability issues related to the coupling constraints</li>
+              </ul>
+            </li>
           </ul>
           <a href="https://pypi.org/project/litrl/">PyPI</a> ·
           <a href="https://huggingface.co/c-gohlke/LitRL">models</a> ·
