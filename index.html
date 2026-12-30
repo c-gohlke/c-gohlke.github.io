@@ -141,6 +141,10 @@
     list-style: disc;
   }
   .bullets li { margin: 0 0 0.3rem; }
+  .bullets .bullets {
+    margin: 0.3rem 0 0;
+    list-style: circle;
+  }
   .links {
     display: flex;
     flex-wrap: wrap;
@@ -191,11 +195,19 @@
             <li>LunarLander, with Soft Actor-Critic.</li>
             <li>Breakout, with Soft Actor-Critic.</li>
             <li>
-              Unit commitment, the scheduling problem of a power system: decide each hour of a day which of three
-              generators (baseload, mid-merit, peaker) run and how much they produce, to serve the demand at the lowest
-              cost. The cost counts fuel, start-ups and lost load, and each generator keeps to its output range and
-              its minimum up and down times. A mixed-integer linear program, with optional limits on the lines between
-              buses, gives the reference solution.
+              Unit commitment (scheduling problem of a power system)
+              <ul class="bullets">
+                <li>
+                  Each hour of a day, decide which of three generators (baseload, mid-merit, peaker) run and how much
+                  they produce, to serve the demand at the lowest cost.
+                </li>
+                <li>The cost counts fuel, start-ups and lost load.</li>
+                <li>Each generator keeps to its output range and its minimum up and down times.</li>
+                <li>
+                  A mixed-integer linear program, with optional limits on the lines between buses, gives the reference
+                  solution.
+                </li>
+              </ul>
             </li>
           </ul>
           <a href="https://pypi.org/project/litrl/">PyPI</a> ·
