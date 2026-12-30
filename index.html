@@ -135,6 +135,12 @@
     display: block;
     color: var(--muted);
   }
+  .bullets {
+    margin: 0.4rem 0 0.6rem;
+    padding-left: 1.2rem;
+    list-style: disc;
+  }
+  .bullets li { margin: 0 0 0.3rem; }
   .links {
     display: flex;
     flex-wrap: wrap;
@@ -176,14 +182,25 @@
     <ul>
       <li>
         <a class="entry" href="https://github.com/c-gohlke-rl/LitRL">LitRL</a>
-        <span class="detail">
+        <div class="detail">
           A reinforcement learning library on PyTorch Lightning, with Soft Actor-Critic and an AlphaGo-style tree search.
-          It includes the unit commitment problem of a power system as an environment, with a mixed-integer linear
-          program as the reference solution.
+          It includes:
+          <ul class="bullets">
+            <li>Connect Four, learned by self-play with the tree search and playable in the demo.</li>
+            <li>LunarLander, with Soft Actor-Critic.</li>
+            <li>Breakout, the Atari game, with Soft Actor-Critic.</li>
+            <li>
+              Unit commitment, the scheduling problem of a power system: decide each hour of a day which of three
+              generators (baseload, mid-merit, peaker) run and how much they produce, to serve the demand at the lowest
+              cost. The cost counts fuel, start-ups and lost load, and each generator keeps to its output range and
+              its minimum up and down times. A mixed-integer linear program, with optional limits on the lines between
+              buses, gives the reference solution.
+            </li>
+          </ul>
           <a href="https://pypi.org/project/litrl/">PyPI</a> ·
           <a href="https://huggingface.co/c-gohlke/LitRL">models</a> ·
           <a href="https://c-gohlke-litrl-demo-frontend.hf.space/folder/ConnectFour">demo</a>
-        </span>
+        </div>
       </li>
     </ul>
   </section>
